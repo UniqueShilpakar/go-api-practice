@@ -1,0 +1,29 @@
+Code	                Kaam
+http.HandleFunc()	    URL ra function connect
+http.ListenAndServe()	Server start
+http.ResponseWriter	    Response pathauna
+*http.Request	        Request details lina
+r.Method	            GET, POST etc. check
+r.URL.Path	            Request ko path lina
+
+/*------------------------------------------------------------*\
+
+//homehandler -> request handle garni func
+//http.handlefunc -> url ra func lai connect garni
+//http.listerandserve() -> server start garni 
+
+/*------------------------------------------------------------*\
+
+/*net/http	         Go package for HTTP
+http.HandleFunc()	 Connects a URL path to a function
+homeHandler	         Function that handles the request
+http.ResponseWriter	 Used to send a response
+*http.Request	     Contains information about the incoming request
+ListenAndServe()	 Starts the HTTP server
+
+In Roman Nepali:
+- r = Client bata aayeko request.
+- w = Client lai response pathaune tool.
+- homeHandler = Request aayepachi execute hune function.
+*/
+/*------------------------------------------------------------*\
